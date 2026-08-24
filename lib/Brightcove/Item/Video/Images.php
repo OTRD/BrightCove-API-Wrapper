@@ -11,9 +11,9 @@ use Brightcove\Item\ObjectBase;
  */
 class Images extends ObjectBase
 {
-    protected array $thumbnail;
+    protected array $thumbnail = [];
 
-    protected array $poster;
+    protected array $poster = [];
 
     public function applyJSON(array $json): void
     {
