@@ -25,6 +25,6 @@ class DI extends API
      */
     protected function diRequest(string $method, string $endPoint, ?string $result, bool $isArray = false, ObjectInterface|null $post = null): ObjectInterface|array|null
     {
-        return $this->client->request($method, '1', 'ingestion', $this->account, $endPoint, $result, $isArray, $post);
+        return $this->client->request($method, '1', 'ingest', $this->account, $endPoint, $result, $isArray, $post);
     }
 }
