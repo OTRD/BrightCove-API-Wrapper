@@ -9,11 +9,11 @@ use Brightcove\Item\ObjectBase;
  */
 class CSS extends ObjectBase
 {
-    protected string $controlBarColor;
+    protected ?string $controlBarColor = null;
 
-    protected string $controlColor;
+    protected ?string $controlColor = null;
 
-    protected string $progressColor;
+    protected ?string $progressColor = null;
 
     public function applyJSON(array $json): void
     {

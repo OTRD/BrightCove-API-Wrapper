@@ -9,9 +9,9 @@ use Brightcove\Item\ObjectBase;
  */
 class UpdateData extends ObjectBase
 {
-    protected string $name;
+    protected ?string $name = null;
 
-    protected string $description;
+    protected ?string $description = null;
 
     public function applyJSON(array $json): void
     {

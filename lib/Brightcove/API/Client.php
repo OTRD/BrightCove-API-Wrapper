@@ -14,7 +14,7 @@ class Client
 
     public static bool $retry = false;
 
-    public static ?bool $httpProxyTunnel = null;
+    public static bool $httpProxyTunnel = false;
 
     public static ?int $proxyAuth = null;
 
@@ -28,9 +28,9 @@ class Client
 
     public static ?string $consumer = null;
 
-    protected string $accessToken;
+    protected ?string $accessToken = null;
 
-    protected int $expiresIn;
+    protected ?int $expiresIn = null;
 
     public function __construct(string $accessToken, int $expiresIn = 0)
     {

@@ -9,13 +9,13 @@ use Brightcove\Item\ObjectBase;
  */
 class StudioConfigurationPlayer extends ObjectBase
 {
-    protected bool $adjusted;
+    protected bool $adjusted = false;
 
-    protected string $height;
+    protected ?string $height = null;
 
-    protected string $width;
+    protected ?string $width = null;
 
-    protected string $units;
+    protected ?string $units = null;
 
     public function applyJSON(array $json): void
     {

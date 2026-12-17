@@ -9,17 +9,17 @@ use Brightcove\Item\ObjectBase;
  */
 class CreateResult extends ObjectBase
 {
-    protected string $id;
+    protected ?string $id = null;
 
-    protected string $url;
+    protected ?string $url = null;
 
-    protected string $embed_code;
+    protected ?string $embed_code = null;
 
-    protected string $embed_in_page;
+    protected ?string $embed_in_page = null;
 
-    protected string $preview_url;
+    protected ?string $preview_url = null;
 
-    protected string $preview_embed_code;
+    protected ?string $preview_embed_code = null;
 
     public function applyJSON(array $json): void
     {

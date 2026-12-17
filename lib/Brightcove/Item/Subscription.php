@@ -9,9 +9,9 @@ use Brightcove\API\Request\SubscriptionRequest;
  */
 class Subscription extends SubscriptionRequest
 {
-    protected string $id;
+    protected ?string $id = null;
 
-    protected string $service_account;
+    protected ?string $service_account = null;
 
     public function applyJSON(array $json): void
     {

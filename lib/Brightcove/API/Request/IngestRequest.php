@@ -9,19 +9,19 @@ use Brightcove\Item\ObjectBase;
  */
 class IngestRequest extends ObjectBase
 {
-    protected IngestRequestMaster $master;
+    protected ?IngestRequestMaster $master = null;
 
-    protected string $profile;
+    protected ?string $profile = null;
 
-    protected array $callbacks;
+    protected array $callbacks = [];
 
-    protected IngestImage $poster;
+    protected ?IngestImage $poster = null;
 
-    protected IngestImage $thumbnail;
+    protected ?IngestImage $thumbnail = null;
 
-    protected bool $captureImages;
+    protected bool $captureImages = false;
 
-    protected array $textTracks;
+    protected array $textTracks = [];
 
     public function __construct()
     {

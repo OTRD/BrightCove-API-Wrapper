@@ -9,9 +9,9 @@ use Brightcove\Item\ObjectBase;
  */
 class BranchList extends ObjectBase
 {
-    protected Branch $master;
+    protected ?Branch $master = null;
 
-    protected Branch $preview;
+    protected ?Branch $preview = null;
 
     public function applyJSON(array $json): void
     {

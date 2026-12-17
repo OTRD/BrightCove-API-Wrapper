@@ -9,11 +9,11 @@ use Brightcove\Item\ObjectBase;
  */
 class Track extends ObjectBase
 {
-    protected string $label;
+    protected ?string $label = null;
 
-    protected string $src;
+    protected ?string $src = null;
 
-    protected string $srcLang;
+    protected ?string $srcLang = null;
 
     public function applyJSON(array $json): void
     {

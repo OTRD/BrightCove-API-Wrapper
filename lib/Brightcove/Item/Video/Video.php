@@ -11,87 +11,87 @@ use Brightcove\Item\ObjectBase;
  */
 class Video extends ObjectBase
 {
-    protected string $id;
+    protected ?string $id = null;
 
-    protected string $account_id;
+    protected ?string $account_id = null;
 
-    protected bool $complete;
+    protected bool $complete = false;
 
     /**
      * ISO 8601 date-time string
      * Date-time video was added to the account; example: "2014-12-09T06:07:11.877Z".
      */
-    protected string $created_at;
+    protected ?string $created_at = null;
 
     /**
      * Marker at a precise time point in the duration of a video.
      * You can use cue points to trigger mid-roll ads or
      * to separate chapters or scenes in a long-form video.
      */
-    protected array $cue_points;
+    protected array $cue_points = [];
 
-    protected array $custom_fields;
+    protected ?array $custom_fields = null;
 
-    protected string $description;
+    protected ?string $description = null;
 
     /**
      * Length of the video in milliseconds.
      */
-    protected int $duration;
+    protected ?int $duration = null;
 
-    protected string $economics;
+    protected ?string $economics = null;
 
-    protected string $folder_id;
+    protected ?string $folder_id = null;
 
     /**
      * If geo-restriction is enabled for the account,
      * this array will contain geo objects which represents
      * geo-restriction properties for the video
      */
-    protected array $geo;
+    protected ?GEO $geo = null;
 
-    protected Images $images;
+    protected ?Images $images = null;
 
-    protected Link $link;
+    protected ?Link $link = null;
 
     /**
      * Maximum 5000 single-byte characters allowed.
      */
-    protected string $long_description;
+    protected ?string $long_description = null;
 
-    protected string $name;
+    protected ?string $name = null;
 
-    protected string $original_filename;
+    protected ?string $original_filename = null;
 
-    protected string $reference_id;
+    protected ?string $reference_id = null;
 
-    protected Schedule $schedule;
+    protected ?Schedule $schedule = null;
 
-    protected Sharing $sharing;
+    protected ?Sharing $sharing = null;
 
     /**
      * The current status of the video: ACTIVE | INACTIVE | PENDING | DELETED.
      */
-    protected string $state;
+    protected ?string $state = null;
 
-    protected array $tags;
+    protected array $tags = [];
 
-    protected array $text_tracks;
+    protected array $text_tracks = [];
 
     /**
      * ISO 8601 date-time string
      * date-time video was last modified.
      * Example: "2015-01-13T17:45:21.977Z"
      */
-    protected string $updated_at;
+    protected ?string $updated_at = null;
 
-    protected string $projection;
+    protected ?string $projection = null;
 
     /**
      * ISO 8601 date-time string
      * Date-time video was published, can differ from created_at; example: "2014-12-09T06:07:11.877Z".
      */
-    protected string $published_at;
+    protected ?string $published_at = null;
 
     public function applyJSON(array $json): void
     {
@@ -248,12 +248,12 @@ class Video extends ObjectBase
         return $this;
     }
 
-    public function getGeo(): array
+    public function getGeo(): GEO
     {
         return $this->geo;
     }
 
-    public function setGeo(array $geo = null): self
+    public function setGeo(GEO $geo = null): self
     {
         $this->geo = $geo;
         $this->fieldChanged('geo');

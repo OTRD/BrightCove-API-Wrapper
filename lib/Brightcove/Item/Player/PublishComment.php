@@ -9,7 +9,7 @@ use Brightcove\Item\ObjectBase;
  */
 class PublishComment extends ObjectBase
 {
-    protected string $comment;
+    protected ?string $comment = null;
 
     public function applyJSON(array $json): void
     {

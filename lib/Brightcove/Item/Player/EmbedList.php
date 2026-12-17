@@ -9,9 +9,9 @@ use Brightcove\Item\ObjectBase;
  */
 class EmbedList extends ObjectBase
 {
-    protected array $items;
+    protected array $items = [];
 
-    protected int $item_count;
+    protected ?int $item_count = null;
 
     public function applyJSON(array $json): void
     {

@@ -4,9 +4,9 @@ namespace Brightcove\API;
 
 abstract class API
 {
-    protected string $account;
+    protected ?string $account = null;
 
-    protected Client $client;
+    protected ?Client $client = null;
 
     public function __construct(Client $client, string $account)
     {

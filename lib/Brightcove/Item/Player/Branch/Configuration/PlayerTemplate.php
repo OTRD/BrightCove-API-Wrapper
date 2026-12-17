@@ -9,9 +9,9 @@ use Brightcove\Item\ObjectBase;
  */
 class PlayerTemplate extends ObjectBase
 {
-    protected string $name;
+    protected ?string $name = null;
 
-    protected string $version;
+    protected ?string $version = null;
 
     public function applyJSON(array $json): void
     {

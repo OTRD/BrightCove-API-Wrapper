@@ -9,7 +9,7 @@ use Brightcove\Item\ObjectBase;
  */
 class Plugin extends ObjectBase
 {
-    protected string $name;
+    protected ?string $name = null;
 
     public function applyJSON(array $json): void
     {

@@ -9,11 +9,11 @@ use Brightcove\Item\ObjectBase;
  */
 class IngestImage extends ObjectBase
 {
-    protected string $url;
+    protected ?string $url = null;
 
-    protected int $width;
+    protected ?int $width = null;
 
-    protected int $height;
+    protected ?int $height = null;
 
     public function applyJSON(array $json): void
     {

@@ -7,11 +7,11 @@ namespace Brightcove\Item;
  */
 class CustomFields extends ObjectBase
 {
-    protected int $max_custom_fields;
+    protected ?int $max_custom_fields = null;
 
-    protected array $custom_fields;
+    protected array $custom_fields = [];
 
-    protected array $standard_fields;
+    protected array $standard_fields = [];
 
     public function applyJSON(array $json): void
     {
