@@ -9,23 +9,23 @@ use Brightcove\Item\ObjectBase;
  */
 class TextTrack extends ObjectBase
 {
-    protected string $id;
+    protected ?string $id = null;
 
-    protected string $src;
+    protected ?string $src = null;
 
-    protected string $srclang;
+    protected ?string $srclang = null;
 
-    protected string $label;
+    protected ?string $label = null;
 
-    protected string $kind;
+    protected ?string $kind = null;
 
-    protected string $mime_type;
+    protected ?string $mime_type = null;
 
-    protected string $asset_id;
+    protected ?string $asset_id = null;
 
-    protected array $sources;
+    protected array $sources = [];
 
-    protected bool $default;
+    protected bool $default = false;
 
     public function applyJSON(array $json): void
     {

@@ -9,7 +9,7 @@ use Brightcove\Item\ObjectBase;
  */
 class StudioConfiguration extends ObjectBase
 {
-    protected StudioConfigurationPlayer $player;
+    protected ?StudioConfigurationPlayer $player = null;
 
     public function applyJSON(array $json): void
     {

@@ -9,13 +9,13 @@ use Brightcove\Item\ObjectBase;
  */
 class Media extends ObjectBase
 {
-    protected string $src;
+    protected ?string $src = null;
 
-    protected array $poster;
+    protected array $poster = [];
 
-    protected array $sources;
+    protected array $sources = [];
 
-    protected array $tracks;
+    protected array $tracks = [];
 
     public function applyJSON(array $json): void
     {

@@ -9,7 +9,7 @@ use Brightcove\Item\ObjectBase;
  */
 class TextTrackSource extends ObjectBase
 {
-    protected string $src;
+    protected ?string $src = null;
 
     public function applyJSON(array $json): void
     {

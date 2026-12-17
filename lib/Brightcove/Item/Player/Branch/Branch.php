@@ -10,15 +10,15 @@ use Brightcove\Item\Player\Branch\Configuration\Configuration;
  */
 class Branch extends ObjectBase
 {
-    protected Configuration $configuration;
+    protected ?Configuration $configuration = null;
 
-    protected string $updated_at;
+    protected ?string $updated_at = null;
 
-    protected string $template_updated_at;
+    protected ?string $template_updated_at = null;
 
-    protected string $master_url;
+    protected ?string $master_url = null;
 
-    protected string $preview_url;
+    protected ?string $preview_url = null;
 
     public function applyJSON(array $json): void
     {

@@ -9,9 +9,9 @@ use Brightcove\Item\ObjectBase;
  */
 class MediaSource extends ObjectBase
 {
-    protected string $type;
+    protected ?string $type = null;
 
-    protected string $src;
+    protected ?string $src = null;
 
     public function applyJSON(array $json): void
     {

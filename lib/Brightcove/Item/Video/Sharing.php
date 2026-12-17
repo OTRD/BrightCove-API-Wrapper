@@ -11,9 +11,9 @@ class Sharing extends ObjectBase
 {
     protected bool $by_external_acct = false;
 
-    protected string $by_id;
+    protected ?string $by_id = null;
 
-    protected string $source_id;
+    protected ?string $source_id = null;
 
     protected bool $to_external_acct = false;
 

@@ -11,9 +11,9 @@ use Brightcove\Item\ObjectBase;
  */
 class Schedule extends ObjectBase
 {
-    protected string $starts_at;
+    protected ?string $starts_at = null;
 
-    protected string $ends_at;
+    protected ?string $ends_at = null;
 
     public function applyJSON(array $json): void
     {

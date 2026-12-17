@@ -11,15 +11,15 @@ use Brightcove\Item\ObjectBase;
  */
 class CuePoint extends ObjectBase
 {
-    protected string $name;
+    protected ?string $name = null;
 
-    protected string $type;
+    protected ?string $type = null;
 
-    protected float $time;
+    protected ?float $time = null;
 
-    protected string $metadata;
+    protected ?string $metadata = null;
 
-    protected bool $force_stop;
+    protected bool $force_stop = false;
 
     public function applyJSON(array $json): void
     {
