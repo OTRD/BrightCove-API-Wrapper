@@ -9,18 +9,18 @@ use Brightcove\Item\ObjectBase;
  */
 class IngestTextTrack extends ObjectBase
 {
-    protected string $url;
+    protected ?string $url = null;
 
-    protected string $srcLang;
+    protected ?string $srcLang = null;
 
-    protected string $label;
+    protected ?string $label = null;
 
     /**
      * allowed values: captions | subtitles | descriptions | chapters | metadata
      */
-    protected string $kind;
+    protected ?string $kind = null;
 
-    protected bool $default;
+    protected bool $default = false;
 
     public function applyJSON(array $json): void
     {

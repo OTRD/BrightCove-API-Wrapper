@@ -9,7 +9,7 @@ use Brightcove\Item\ObjectBase;
  */
 class IngestResponse extends ObjectBase
 {
-    protected string $id;
+    protected ?string $id = null;
 
     public function applyJSON(array $json): void
     {

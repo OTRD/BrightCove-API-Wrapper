@@ -9,7 +9,7 @@ use Brightcove\Item\ObjectBase;
  */
 class IngestRequestMaster extends ObjectBase
 {
-    protected string $url;
+    protected ?string $url = null;
 
     public function applyJSON(array $json): void
     {

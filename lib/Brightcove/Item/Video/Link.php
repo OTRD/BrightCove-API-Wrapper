@@ -11,9 +11,9 @@ use Brightcove\Item\ObjectBase;
  */
 class Link extends ObjectBase
 {
-    protected string $text;
+    protected ?string $text = null;
 
-    protected string $url;
+    protected ?string $url = null;
 
     public function applyJSON(array $json): void
     {

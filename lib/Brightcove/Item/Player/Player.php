@@ -10,21 +10,21 @@ use Brightcove\Item\Player\Branch\BranchList;
  */
 class Player extends ObjectBase
 {
-    protected string $accountId;
+    protected ?string $accountId = null;
 
-    protected BranchList $branches;
+    protected ?BranchList $branches = null;
 
-    protected string $description;
+    protected ?string $description = null;
 
-    protected string $id;
+    protected ?string $id = null;
 
-    protected string $name;
+    protected ?string $name = null;
 
-    protected string $created_at;
+    protected ?string $created_at = null;
 
-    protected string $url;
+    protected ?string $url = null;
 
-    protected int $embed_count;
+    protected ?int $embed_count = null;
 
     public function applyJSON(array $json): void
     {

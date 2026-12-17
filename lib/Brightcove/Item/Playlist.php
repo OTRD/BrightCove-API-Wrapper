@@ -7,29 +7,29 @@ namespace Brightcove\Item;
  */
 class Playlist extends ObjectBase
 {
-    protected string $id;
+    protected ?string $id = null;
 
-    protected string $account;
+    protected ?string $account = null;
 
-    protected string $created_at;
+    protected ?string $created_at = null;
 
-    protected string $description;
+    protected ?string $description = null;
 
-    protected bool $favorite;
+    protected bool $favorite = false;
 
-    protected int $limit;
+    protected ?int $limit = null;
 
-    protected string $name;
+    protected ?string $name = null;
 
-    protected string $reference_id;
+    protected ?string $reference_id = null;
 
-    protected string $search;
+    protected ?string $search = null;
 
-    protected string $type;
+    protected ?string $type = null;
 
-    protected string $updated_at;
+    protected ?string $updated_at = null;
 
-    protected array $video_ids;
+    protected array $video_ids = [];
 
     public function applyJSON(array $json): void
     {

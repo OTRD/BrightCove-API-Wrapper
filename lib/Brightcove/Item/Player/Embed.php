@@ -11,25 +11,25 @@ use Brightcove\Item\Player\Embed\PublishRequest;
  */
 class Embed extends ObjectBase
 {
-    protected BranchList $branches;
+    protected ?BranchList $branches = null;
 
-    protected string $embed_code;
+    protected ?string $embed_code = null;
 
-    protected string $embed_in_page;
+    protected ?string $embed_in_page = null;
 
-    protected string $id;
+    protected ?string $id = null;
 
-    protected string $name;
+    protected ?string $name = null;
 
-    protected string $preview_embed_code;
+    protected ?string $preview_embed_code = null;
 
-    protected PublishRequest $publish_request;
+    protected ?PublishRequest $publish_request = null;
 
-    protected string $preview_url;
+    protected ?string $preview_url = null;
 
-    protected string $repository_url;
+    protected ?string $repository_url = null;
 
-    protected string $url;
+    protected ?string $url = null;
 
     public function applyJSON(array $json): void
     {

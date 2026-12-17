@@ -9,7 +9,7 @@ use Brightcove\Item\Player\Branch\Configuration\Configuration;
  */
 class CreateData extends UpdateData
 {
-    protected Configuration $configuration;
+    protected ?Configuration $configuration = null;
 
     public function applyJSON(array $json): void
     {

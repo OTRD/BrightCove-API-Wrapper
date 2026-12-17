@@ -9,45 +9,45 @@ use Brightcove\Item\ObjectBase;
  */
 class Configuration extends ObjectBase
 {
-    protected bool $autoAdvance;
+    protected bool $autoAdvance = false;
 
-    protected bool $autoPlay;
+    protected bool $autoPlay = false;
 
-    protected CSS $css;
+    protected ?CSS $css = null;
 
-    protected Media $media;
+    protected ?Media $media = null;
 
-    protected Player $player;
+    protected ?Player $player = null;
 
-    protected bool $playlist;
+    protected bool $playlist = false;
 
-    protected bool $playOnSelect;
+    protected bool $playOnSelect = false;
 
-    protected array $scripts;
+    protected array $scripts = [];
 
-    protected array $stylesheets;
+    protected array $stylesheets = [];
 
-    protected array $plugins;
+    protected array $plugins = [];
 
-    protected bool $errors;
+    protected bool $errors = false;
 
-    protected bool $fullscreenControl;
+    protected bool $fullscreenControl = false;
 
-    protected array $languages;
+    protected array $languages = [];
 
-    protected bool $loop;
+    protected bool $loop = false;
 
-    protected string $preload;
+    protected ?string $preload = null;
 
-    protected string|bool $skin;
+    protected string|bool $skin = false;
 
-    protected array $techOrder;
+    protected array $techOrder = [];
 
-    protected VideoCloud $videoCloud;
+    protected ?VideoCloud $videoCloud = null;
 
-    protected StudioConfiguration $studioConfiguration;
+    protected ?StudioConfiguration $studioConfiguration = null;
 
-    protected ?string $embedName;
+    protected ?string $embedName = null;
 
     public function applyJSON(array $json): void
     {

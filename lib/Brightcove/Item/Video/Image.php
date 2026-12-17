@@ -11,11 +11,11 @@ use Brightcove\Item\ObjectBase;
  */
 class Image extends ObjectBase
 {
-    protected string $id;
+    protected ?string $id = null;
 
-    protected string $src;
+    protected ?string $src = null;
 
-    protected array $sources;
+    protected array $sources = [];
 
     public function applyJSON(array $json): void
     {

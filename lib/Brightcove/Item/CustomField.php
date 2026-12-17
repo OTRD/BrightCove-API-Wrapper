@@ -7,17 +7,17 @@ namespace Brightcove\Item;
  */
 class CustomField extends ObjectBase
 {
-    protected string $id;
+    protected ?string $id = null;
 
-    protected string $display_name;
+    protected ?string $display_name = null;
 
-    protected string $description;
+    protected ?string $description = null;
 
-    protected bool $required;
+    protected bool $required = false;
 
-    protected string $type;
+    protected ?string $type = null;
 
-    protected array $enum_values;
+    protected array $enum_values = [];
 
     public function applyJSON(array $json): void
     {

@@ -9,9 +9,9 @@ use Brightcove\Item\ObjectBase;
  */
 class VideoCloud extends ObjectBase
 {
-    protected string $policyKey;
+    protected ?string $policyKey = null;
 
-    protected string $video;
+    protected ?string $video = null;
 
     public function applyJSON(array $json): void
     {

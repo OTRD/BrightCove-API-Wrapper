@@ -9,9 +9,9 @@ use Brightcove\Item\ObjectBase;
  */
 class SubscriptionRequest extends ObjectBase
 {
-    protected string $endpoint;
+    protected ?string $endpoint = null;
 
-    protected array $events;
+    protected array $events = [];
 
     public function applyJSON(array $json): void
     {

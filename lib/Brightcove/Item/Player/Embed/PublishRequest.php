@@ -9,23 +9,23 @@ use Brightcove\Item\ObjectBase;
  */
 class PublishRequest extends ObjectBase
 {
-    protected string $author;
+    protected ?string $author = null;
 
-    protected string $buildLog;
+    protected ?string $buildLog = null;
 
-    protected string $comment;
+    protected ?string $comment = null;
 
-    protected string $elapsed_time;
+    protected ?string $elapsed_time = null;
 
-    protected string $errorCode;
+    protected ?string $errorCode = null;
 
-    protected string $queue_msg_id;
+    protected ?string $queue_msg_id = null;
 
-    protected string $requested_at;
+    protected ?string $requested_at = null;
 
-    protected string $retries;
+    protected ?string $retries = null;
 
-    protected string $status;
+    protected ?string $status = null;
 
     public function applyJSON(array $json): void
     {
